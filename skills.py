@@ -12,6 +12,7 @@ SKILLS = {
     "NumPy": ["numpy"],
     "Scikit-learn": ["scikit-learn", "sklearn"],
     "Machine Learning": ["machine learning"],
+    "NLP": ["nlp", "natural language processing"],
     "Deep Learning": ["deep learning"],
     "Generative AI": ["generative ai", "genai"],
     "RAG": ["rag", "retrieval-augmented generation"],
