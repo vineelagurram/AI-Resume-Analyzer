@@ -50,3 +50,10 @@ Sample resume analysis showing text similarity,
 skill coverage, matching skills, and missing keywords.
 
 ![Analysis Results](analysis-results.png)
+
+
+## Live Demo
+
+[Launch AI Resume Analyzer](https://ai-resume-analyzer-tzjesztxhwhnhdopp9ymct.streamlit.app/)
+
+For demonstration, please use fictional or redacted resumes.
