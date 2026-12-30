@@ -42,3 +42,11 @@ score or hiring probability.
 
 ## Author
 Vineela Gurram
+
+
+## Application Demo
+
+Sample resume analysis showing text similarity,
+skill coverage, matching skills, and missing keywords.
+
+![Analysis Results](analysis-results.png)
